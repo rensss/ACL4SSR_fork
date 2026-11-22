@@ -1,7 +1,6 @@
 # Generated from Clash/own/Bilibili.yaml. Do not edit.
 # 内容：Bilibili 哔哩哔哩
-# 数量：23条
-#   #   #
+# 数量：21条
 host,apiintl.biliapi.net,direct
 host,upos-hz-mirrorakam.akamaized.net,direct
 host-suffix,acg.tv,direct
@@ -16,6 +15,7 @@ host-suffix,bilibili.com,direct
 host-suffix,bilibili.tv,direct
 host-suffix,biligame.com,direct
 host-suffix,biligame.net,direct
+host-suffix,biliimg.com,direct
 host-suffix,biliintl.co,direct
 host-suffix,bilivideo.cn,direct
 host-suffix,bilivideo.com,direct

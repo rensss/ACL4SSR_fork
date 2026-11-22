@@ -1,7 +1,6 @@
 # Generated from Clash/own/Netflix.yaml. Do not edit.
 # 内容：Netflix
-# 数量：41条
-#
+# 数量：40条
 host-keyword,apiproxy-device-prod-nlb-,direct
 host-keyword,dualstack.apiproxy-,direct
 host-keyword,netflixdnstest,direct

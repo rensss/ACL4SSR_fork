@@ -1,8 +1,4 @@
 # Generated from Clash/own/ProxyGFWlist.yaml. Do not edit.
-host-wildcard,*.pimg.tw,direct
-host-wildcard,*.sf.net,direct
-host-wildcard,*.tuzaijidi.com,direct
-host-wildcard,*.wordpress.com,direct
 host-wildcard,*2.bahamut.com.tw,direct
 host-suffix,000webhost.com,direct
 host-suffix,0rz.tw,direct
@@ -2894,6 +2890,7 @@ host-suffix,picasaweb.com,direct
 host-suffix,picsart.com,direct
 host-suffix,picuki.com,direct
 host-suffix,pigav.com,direct
+host-suffix,pimg.tw,direct
 host-suffix,pin-cong.com,direct
 host-suffix,pin6.com,direct
 host-suffix,pincong.rocks,direct
@@ -3243,6 +3240,7 @@ host-suffix,sex.com,direct
 host-suffix,sex3.com,direct
 host-suffix,sex8.cc,direct
 host-suffix,sexinsex.net,direct
+host-suffix,sf.net,direct
 host-suffix,sfshibao.com,direct
 host-suffix,sftuk.org,direct
 host-suffix,sgqt0j.launches.appsflyersdk.com,direct
@@ -4177,6 +4175,7 @@ host-suffix,wombo.ai,direct
 host-suffix,woolyss.com,direct
 host-suffix,woopie.jp,direct
 host-suffix,woopie.tv,direct
+host-suffix,wordpress.com,direct
 host-suffix,work2icu.org,direct
 host-suffix,workatruna.com,direct
 host-suffix,workerempowerment.org,direct

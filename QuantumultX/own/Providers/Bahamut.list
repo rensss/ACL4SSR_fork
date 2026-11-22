@@ -1,7 +1,6 @@
 # Generated from Clash/own/Bahamut.yaml. Do not edit.
 # 内容：Bahamut
-# 数量：6条
-#
+# 数量：5条
 host,bahamut.akamaized.net,direct
 host,gamer-cds.cdn.hinet.net,direct
 host,gamer2-cds.cdn.hinet.net,direct

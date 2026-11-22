@@ -1,7 +1,6 @@
 # Generated from Clash/own/YouTube.yaml. Do not edit.
 # 内容：YouTube
-# 数量：17条
-#   #   #
+# 数量：14条
 host-keyword,youtube,direct
 host,youtubei.googleapis.com,direct
 host,yt3.ggpht.com,direct
