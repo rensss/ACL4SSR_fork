@@ -4490,6 +4490,14 @@
     },
     {
       "code": "option-removed",
+      "line": 518,
+      "message": "QX has no equivalent for no-resolve; the option was removed.",
+      "path": "ProxyLite.yaml",
+      "rule_type": "IP-CIDR",
+      "severity": "warning"
+    },
+    {
+      "code": "option-removed",
       "line": 519,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "ProxyLite.yaml",
@@ -4509,7 +4517,7 @@
       "line": 521,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "ProxyLite.yaml",
-      "rule_type": "IP-CIDR",
+      "rule_type": "IP-CIDR6",
       "severity": "warning"
     },
     {
@@ -4530,10 +4538,10 @@
     },
     {
       "code": "option-removed",
-      "line": 524,
+      "line": 530,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "ProxyLite.yaml",
-      "rule_type": "IP-CIDR6",
+      "rule_type": "IP-CIDR",
       "severity": "warning"
     },
     {
@@ -4647,18 +4655,10 @@
       "path": "ProxyLite.yaml",
       "rule_type": "IP-CIDR",
       "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 545,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "ProxyLite.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
     }
   ],
   "summary": {
-    "converted_rules": 8731,
+    "converted_rules": 8733,
     "generated_files": 39,
     "mapped_rule_sets": 39,
     "skipped_rules": 1,

@@ -133,6 +133,7 @@ host-suffix,agoogleaday.com,direct
 host-suffix,agro.hk,direct
 host-suffix,ai.dev,direct
 host-suffix,ai.studio,direct
+host-suffix,aicu.cc,direct
 host-suffix,aidc.com.tw,direct
 host-suffix,aihub.top,direct
 host-suffix,aiosearch.com,direct
@@ -900,6 +901,7 @@ host-suffix,dalianmeng.org,direct
 host-suffix,daliulian.org,direct
 host-suffix,danbooru.donmai.us,direct
 host-suffix,danke4china.net,direct
+host-suffix,danmakus.com,direct
 host-suffix,darmau.co,direct
 host-suffix,darpa.mil,direct
 host-suffix,darrenliuwei.com,direct
@@ -3368,6 +3370,7 @@ host-suffix,southmongolia.org,direct
 host-suffix,southnews.com.tw,direct
 host-suffix,southpark.cc.com,direct
 host-suffix,sowers.org.hk,direct
+host-suffix,spacedesk.net,direct
 host-suffix,spaceforce.mil,direct
 host-suffix,spaces.hightail.com,direct
 host-suffix,spacex.com,direct
