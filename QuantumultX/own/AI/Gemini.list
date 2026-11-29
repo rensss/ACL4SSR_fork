@@ -10,6 +10,8 @@ host-keyword,generativelanguage,direct
 # [Gemini Web & Consumer Products]
 host-suffix,gemini.google.com,direct
 host-suffix,gemini.gstatic.com,direct
+host,geminiweb-pa.clients6.google.com,direct
+host,geminiweb-pa.clients.google.com,direct
 host-suffix,bard.google.com,direct
 host-suffix,generativeai.google,direct
 host-suffix,deepmind.com,direct

@@ -12,6 +12,8 @@ payload:
   # [Gemini Web & Consumer Products]
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,deepmind.com
