@@ -61,7 +61,7 @@ payload:
 - DOMAIN-SUFFIX,engadget.com
 - DOMAIN-SUFFIX,minepi.com
 - DOMAIN-SUFFIX,hlib.cc
-- DOMAIN,mavlcode.adpub.co
+#- DOMAIN,mavlcode.adpub.co
 - DOMAIN-KEYWORD,liteapks
 - DOMAIN-SUFFIX,jsdelivr.net
 - DOMAIN-SUFFIX,slack.com
