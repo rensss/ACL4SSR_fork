@@ -61,7 +61,7 @@ host-keyword,paofusub,direct
 host-suffix,engadget.com,direct
 host-suffix,minepi.com,direct
 host-suffix,hlib.cc,direct
-host,mavlcode.adpub.co,direct
+#- DOMAIN,mavlcode.adpub.co
 host-keyword,liteapks,direct
 host-suffix,jsdelivr.net,direct
 host-suffix,slack.com,direct
