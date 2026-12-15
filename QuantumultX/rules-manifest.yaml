@@ -119,7 +119,3 @@ rule-sets:
   source: ProxyLite.yaml
   output: Providers/ProxyLite.list
   tag: Provider-ProxyLite
-- source: MyRules.yaml
-  tag: Own-MyRules
-  enabled: true
-  update-interval: 86400

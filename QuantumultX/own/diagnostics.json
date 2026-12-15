@@ -634,94 +634,6 @@
     },
     {
       "code": "option-removed",
-      "line": 11,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 205,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 206,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 207,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 208,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 209,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 210,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 211,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR6",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 212,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR6",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 213,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR6",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 214,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "MyRules.yaml",
-      "rule_type": "IP-CIDR6",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
       "line": 172,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "ProxyMedia.yaml",
@@ -4538,14 +4450,6 @@
     },
     {
       "code": "option-removed",
-      "line": 530,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "ProxyLite.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
       "line": 531,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "ProxyLite.yaml",
@@ -4658,11 +4562,11 @@
     }
   ],
   "summary": {
-    "converted_rules": 8740,
-    "generated_files": 39,
-    "mapped_rule_sets": 39,
+    "converted_rules": 8489,
+    "generated_files": 38,
+    "mapped_rule_sets": 38,
     "skipped_rules": 1,
-    "source_files": 39,
-    "warnings": 582
+    "source_files": 38,
+    "warnings": 570
   }
 }

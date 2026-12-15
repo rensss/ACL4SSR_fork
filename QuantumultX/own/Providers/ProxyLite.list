@@ -241,8 +241,8 @@ host-keyword,uk-live,direct
 host-suffix,bbc.co,direct
 host-suffix,bbc.com,direct
 # Claude
-host-suffix,claude.ai,direct
-host-suffix,anthropic.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,claude.ai
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,anthropic.com
 # Developer 开发者常用国外网站、镜像和论坛
 host-suffix,apache.org,direct
 host-suffix,docker.com,direct
@@ -254,10 +254,10 @@ host-suffix,gitlab.com,direct
 host-suffix,gitlab.io,direct
 host-suffix,jitpack.io,direct
 host-suffix,maven.org,direct
-host-suffix,medium.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,medium.com
 host-suffix,mvnrepository.com,direct
 host-suffix,quay.io,direct
-host-suffix,reddit.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,reddit.com
 host-suffix,redhat.com,direct
 host-suffix,sonatype.org,direct
 host-suffix,sourcegraph.com,direct
@@ -269,8 +269,8 @@ host,d1q6f0aelx0por.cloudfront.net,direct
 host,d2wy8f7a9ursnm.cloudfront.net,direct
 host,d36jcksde1wxzq.cloudfront.net,direct
 host-suffix,compose-spec.io,direct
-host-suffix,docker.com,direct
-host-suffix,docker.io,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,docker.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,docker.io
 host-suffix,dockerhub.com,direct
 # Discord
 host-suffix,discord.co,direct
@@ -381,28 +381,28 @@ ip-cidr,119.235.236.0/23,direct
 ip-cidr,147.92.128.0/17,direct
 ip-cidr,203.104.128.0/19,direct
 # OpenAi
-host-keyword,openai,direct
-host-suffix,auth0.com,direct
+# [dup removed 2026-12-15] DOMAIN-KEYWORD,openai
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,auth0.com
 host-suffix,challenges.cloudflare.com,direct
-host-suffix,chatgpt.com,direct
-host-suffix,client-api.arkoselabs.com,direct
-host-suffix,events.statsigapi.net,direct
-host-suffix,featuregates.org,direct
-host-suffix,identrust.com,direct
-host-suffix,intercom.io,direct
-host-suffix,intercomcdn.com,direct
-host-suffix,oaistatic.com,direct
-host-suffix,oaiusercontent.com,direct
-host-suffix,openai.com,direct
-host-suffix,openaiapi-site.azureedge.net,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,chatgpt.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,client-api.arkoselabs.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,events.statsigapi.net
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,featuregates.org
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,identrust.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,intercom.io
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,intercomcdn.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,oaistatic.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,oaiusercontent.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,openai.com
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 host-suffix,sentry.io,direct
-host-suffix,sora.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,sora.com
 host-suffix,stripe.com,direct
 # OneDrive
 host-keyword,1drv,direct
 host-keyword,onedrive,direct
 host-keyword,skydrive,direct
-host-suffix,livefilestore.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,livefilestore.com
 host-suffix,oneclient.sfx.ms,direct
 host-suffix,onedrive.com,direct
 host-suffix,onedrive.live.com,direct
@@ -414,7 +414,7 @@ host-suffix,storage.msn.com,direct
 # DOMAIN-SUFFIX,aria.microsoft.com
 host-suffix,microsoftpersonalcontent.com,direct
 # Porn
-host-keyword,porn,direct
+# [dup removed 2026-12-15] DOMAIN-KEYWORD,porn
 host-suffix,8teenxxx.com,direct
 host-suffix,ahcdn.com,direct
 host-suffix,bcvcdn.com,direct
@@ -443,7 +443,7 @@ host-suffix,pximg.net,direct
 host-suffix,fanbox.cc,direct
 # Spark
 host-suffix,amplitude.com,direct
-host-suffix,firebaseio.com,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,firebaseio.com
 host-suffix,hockeyapp.net,direct
 host-suffix,readdle.com,direct
 host-suffix,smartmailcloud.com,direct
@@ -471,7 +471,7 @@ host-suffix,taptap.tw,direct
 # Twitch
 host-suffix,twitch.tv,direct
 host-suffix,ttvnw.net,direct
-host-suffix,jtvnw.net,direct
+# [dup removed 2026-12-15] DOMAIN-SUFFIX,jtvnw.net
 host-keyword,ttvnw,direct
 # Twitter
 host-suffix,t.co,direct
@@ -496,7 +496,7 @@ ip6-cidr,2001:b28:f23f::/48,direct
 host-suffix,terabox.com,direct
 host-suffix,teraboxcdn.com,direct
 # Whatsapp
-ip-cidr,18.194.0.0/15,direct
+# [dup removed 2026-12-15] IP-CIDR,18.194.0.0/15,no-resolve
 ip-cidr,34.224.0.0/12,direct
 ip-cidr,54.242.0.0/15,direct
 ip-cidr,50.22.198.204/30,direct

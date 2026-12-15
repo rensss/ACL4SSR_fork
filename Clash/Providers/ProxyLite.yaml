@@ -249,8 +249,8 @@ payload:
   - DOMAIN-SUFFIX,bbc.com
 
   # Claude
-  - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,anthropic.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,claude.ai
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,anthropic.com
 
   # Developer 开发者常用国外网站、镜像和论坛
   - DOMAIN-SUFFIX,apache.org
@@ -263,10 +263,10 @@ payload:
   - DOMAIN-SUFFIX,gitlab.io
   - DOMAIN-SUFFIX,jitpack.io
   - DOMAIN-SUFFIX,maven.org
-  - DOMAIN-SUFFIX,medium.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,mvnrepository.com
   - DOMAIN-SUFFIX,quay.io
-  - DOMAIN-SUFFIX,reddit.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,reddit.com
   - DOMAIN-SUFFIX,redhat.com
   - DOMAIN-SUFFIX,sonatype.org
   - DOMAIN-SUFFIX,sourcegraph.com
@@ -279,8 +279,8 @@ payload:
   - DOMAIN,d2wy8f7a9ursnm.cloudfront.net
   - DOMAIN,d36jcksde1wxzq.cloudfront.net
   - DOMAIN-SUFFIX,compose-spec.io
-  - DOMAIN-SUFFIX,docker.com
-  - DOMAIN-SUFFIX,docker.io
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,docker.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,docker.io
   - DOMAIN-SUFFIX,dockerhub.com
 
   # Discord
@@ -401,29 +401,29 @@ payload:
   - IP-CIDR,203.104.128.0/19,no-resolve
 
   # OpenAi
-  - DOMAIN-KEYWORD,openai
-  - DOMAIN-SUFFIX,auth0.com
+  # [dup removed 2026-12-15] DOMAIN-KEYWORD,openai
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,auth0.com
   - DOMAIN-SUFFIX,challenges.cloudflare.com
-  - DOMAIN-SUFFIX,chatgpt.com
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
-  - DOMAIN-SUFFIX,featuregates.org
-  - DOMAIN-SUFFIX,identrust.com
-  - DOMAIN-SUFFIX,intercom.io
-  - DOMAIN-SUFFIX,intercomcdn.com
-  - DOMAIN-SUFFIX,oaistatic.com
-  - DOMAIN-SUFFIX,oaiusercontent.com
-  - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,chatgpt.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,client-api.arkoselabs.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,events.statsigapi.net
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,featuregates.org
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,identrust.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,intercom.io
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,intercomcdn.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,oaistatic.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,oaiusercontent.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,openai.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,sentry.io
-  - DOMAIN-SUFFIX,sora.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,stripe.com
 
   # OneDrive
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,onedrive
   - DOMAIN-KEYWORD,skydrive
-  - DOMAIN-SUFFIX,livefilestore.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,oneclient.sfx.ms
   - DOMAIN-SUFFIX,onedrive.com
   - DOMAIN-SUFFIX,onedrive.live.com
@@ -436,7 +436,7 @@ payload:
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
 
   # Porn
-  - DOMAIN-KEYWORD,porn
+  # [dup removed 2026-12-15] DOMAIN-KEYWORD,porn
   - DOMAIN-SUFFIX,8teenxxx.com
   - DOMAIN-SUFFIX,ahcdn.com
   - DOMAIN-SUFFIX,bcvcdn.com
@@ -467,7 +467,7 @@ payload:
 
   # Spark
   - DOMAIN-SUFFIX,amplitude.com
-  - DOMAIN-SUFFIX,firebaseio.com
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,firebaseio.com
   - DOMAIN-SUFFIX,hockeyapp.net
   - DOMAIN-SUFFIX,readdle.com
   - DOMAIN-SUFFIX,smartmailcloud.com
@@ -498,7 +498,7 @@ payload:
   # Twitch
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,ttvnw.net
-  - DOMAIN-SUFFIX,jtvnw.net
+  # [dup removed 2026-12-15] DOMAIN-SUFFIX,jtvnw.net
   - DOMAIN-KEYWORD,ttvnw
 
   # Twitter
@@ -527,7 +527,7 @@ payload:
   - DOMAIN-SUFFIX,teraboxcdn.com
 
   # Whatsapp
-  - IP-CIDR,18.194.0.0/15,no-resolve
+  # [dup removed 2026-12-15] IP-CIDR,18.194.0.0/15,no-resolve
   - IP-CIDR,34.224.0.0/12,no-resolve
   - IP-CIDR,54.242.0.0/15,no-resolve
   - IP-CIDR,50.22.198.204/30,no-resolve
