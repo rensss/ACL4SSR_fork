@@ -84,7 +84,7 @@ host-keyword,alimama,direct
 host-keyword,alipay,direct
 host-keyword,appzapp,direct
 host-keyword,baidupcs,direct
-host-keyword,bilibili,direct
+# - DOMAIN-KEYWORD,bilibili  # 2026-12-15 移除：抢占 Bilibili/BilibiliHMT 专用组，改由哔哩哔哩策略组接管
 host-keyword,ccgslb,direct
 host-keyword,chinacache,direct
 host-keyword,duobao,direct
@@ -370,7 +370,9 @@ host-suffix,zmzapi.net,direct
 host-suffix,zmzfile.com,direct
 host-keyword,announce,direct
 host-keyword,torrent,direct
-host-keyword,tracker,direct
+# - DOMAIN-KEYWORD,tracker  # 2026-12-15 收窄：误伤 adeventtracker.spotify.com，改为显式 rutracker 域名
+host-suffix,rutracker.org,direct
+host-suffix,rutracker.net,direct
 host-suffix,animebytes.tv,direct
 host-suffix,animetorrents.me,direct
 host-suffix,awesome-hd.me,direct

@@ -84,7 +84,7 @@ payload:
 - DOMAIN-KEYWORD,alipay
 - DOMAIN-KEYWORD,appzapp
 - DOMAIN-KEYWORD,baidupcs
-- DOMAIN-KEYWORD,bilibili
+# - DOMAIN-KEYWORD,bilibili  # 2026-12-15 移除：抢占 Bilibili/BilibiliHMT 专用组，改由哔哩哔哩策略组接管
 - DOMAIN-KEYWORD,ccgslb
 - DOMAIN-KEYWORD,chinacache
 - DOMAIN-KEYWORD,duobao
@@ -370,7 +370,9 @@ payload:
 - DOMAIN-SUFFIX,zmzfile.com
 - DOMAIN-KEYWORD,announce
 - DOMAIN-KEYWORD,torrent
-- DOMAIN-KEYWORD,tracker
+# - DOMAIN-KEYWORD,tracker  # 2026-12-15 收窄：误伤 adeventtracker.spotify.com，改为显式 rutracker 域名
+- DOMAIN-SUFFIX,rutracker.org
+- DOMAIN-SUFFIX,rutracker.net
 - DOMAIN-SUFFIX,animebytes.tv
 - DOMAIN-SUFFIX,animetorrents.me
 - DOMAIN-SUFFIX,awesome-hd.me

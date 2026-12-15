@@ -72,6 +72,7 @@ rule-sets:
   tag: Own-NivodTV
 - source: Porn.yaml
   tag: Own-Porn
+  force-policy: Porn
 - source: Game.yaml
   tag: Own-Game
 - source: ChinaMedia.yaml

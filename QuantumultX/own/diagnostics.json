@@ -938,22 +938,6 @@
     },
     {
       "code": "option-removed",
-      "line": 654,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
-      "line": 655,
-      "message": "QX has no equivalent for no-resolve; the option was removed.",
-      "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
-      "severity": "warning"
-    },
-    {
-      "code": "option-removed",
       "line": 656,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
@@ -1005,7 +989,7 @@
       "line": 662,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR6",
+      "rule_type": "IP-CIDR",
       "severity": "warning"
     },
     {
@@ -1013,7 +997,7 @@
       "line": 663,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR6",
+      "rule_type": "IP-CIDR",
       "severity": "warning"
     },
     {
@@ -1037,7 +1021,7 @@
       "line": 666,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
+      "rule_type": "IP-CIDR6",
       "severity": "warning"
     },
     {
@@ -1045,7 +1029,7 @@
       "line": 667,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
+      "rule_type": "IP-CIDR6",
       "severity": "warning"
     },
     {
@@ -1069,7 +1053,7 @@
       "line": 670,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR6",
+      "rule_type": "IP-CIDR",
       "severity": "warning"
     },
     {
@@ -1077,7 +1061,7 @@
       "line": 671,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR6",
+      "rule_type": "IP-CIDR",
       "severity": "warning"
     },
     {
@@ -1101,7 +1085,7 @@
       "line": 674,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
+      "rule_type": "IP-CIDR6",
       "severity": "warning"
     },
     {
@@ -1109,7 +1093,7 @@
       "line": 675,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
-      "rule_type": "IP-CIDR",
+      "rule_type": "IP-CIDR6",
       "severity": "warning"
     },
     {
@@ -2859,6 +2843,22 @@
     {
       "code": "option-removed",
       "line": 894,
+      "message": "QX has no equivalent for no-resolve; the option was removed.",
+      "path": "User-ruls-direct.yaml",
+      "rule_type": "IP-CIDR",
+      "severity": "warning"
+    },
+    {
+      "code": "option-removed",
+      "line": 895,
+      "message": "QX has no equivalent for no-resolve; the option was removed.",
+      "path": "User-ruls-direct.yaml",
+      "rule_type": "IP-CIDR",
+      "severity": "warning"
+    },
+    {
+      "code": "option-removed",
+      "line": 896,
       "message": "QX has no equivalent for no-resolve; the option was removed.",
       "path": "User-ruls-direct.yaml",
       "rule_type": "IP-CIDR",
@@ -4658,7 +4658,7 @@
     }
   ],
   "summary": {
-    "converted_rules": 8741,
+    "converted_rules": 8740,
     "generated_files": 39,
     "mapped_rule_sets": 39,
     "skipped_rules": 1,

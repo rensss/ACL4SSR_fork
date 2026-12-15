@@ -9,7 +9,7 @@ payload:
 - DOMAIN-KEYWORD,adsserving
 - DOMAIN-KEYWORD,adsystem
 - DOMAIN-KEYWORD,adwords
-- DOMAIN-KEYWORD,analysis
+# - DOMAIN-KEYWORD,analysis  # 2026-12-15 移除：误杀 xivanalysis.com / hybrid-analysis.com / picanalysis.vivo.com.cn
 - DOMAIN-KEYWORD,applovin
 - DOMAIN-KEYWORD,appsflyer
 - DOMAIN-KEYWORD,domob

@@ -9,7 +9,7 @@ host-keyword,adsrvmedia,direct
 host-keyword,adsserving,direct
 host-keyword,adsystem,direct
 host-keyword,adwords,direct
-host-keyword,analysis,direct
+# - DOMAIN-KEYWORD,analysis  # 2026-12-15 移除：误杀 xivanalysis.com / hybrid-analysis.com / picanalysis.vivo.com.cn
 host-keyword,applovin,direct
 host-keyword,appsflyer,direct
 host-keyword,domob,direct
