@@ -1,0 +1,40 @@
+# 与主 Clash profile 的 rules 顺序保持一致的 rule-provider 优先级（越靠前越先匹配）。
+# 主 profile 规则增删或调序时，请同步更新本文件。
+priority:
+  - AdRemove
+  - AppPurification
+  - User-rules-direct
+  - User-rules-outside
+  - OpenAI
+  - Claude
+  - Gemini
+  - xAI
+  - Cursor
+  - Trae
+  - Windsurf
+  - AugmentCode
+  - User-AI-rules
+  - User-AI-TW
+  - Telegram
+  - YouTube
+  - GoogleFCM
+  - Google
+  - Apple
+  - Github
+  - Dropbox
+  - OneDrive
+  - Microsoft
+  - TikTok
+  - Spotify
+  - Netflix
+  - Bahamut
+  - Bilibili
+  - BilibiliHMT
+  - NetEaseMusic
+  - NivodTV
+  - Porn
+  - Game
+  - ChinaMedia
+  - ProxyMedia
+  - ProxyLite
+  - ProxyGFWlist
